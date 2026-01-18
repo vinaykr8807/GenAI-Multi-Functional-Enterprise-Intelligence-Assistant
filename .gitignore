@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/
+
+# Data
+*.csv
+*.json
+data/
+faiss_index/
+
+# Cloudflare Tunnel Credentials
+.cloudflared/
+*-tunnel.json
+cloudflared-credentials.json
+
+# Environment
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
